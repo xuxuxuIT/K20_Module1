@@ -14,3 +14,4 @@ function Badge({ children, type }) {
 }
 
 export default Badge;
+``;
