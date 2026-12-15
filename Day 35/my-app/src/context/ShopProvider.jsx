@@ -2,6 +2,7 @@ import { useReducer } from "react";
 import { ShopContext } from "./ShopContext";
 import { shopReducer, initialState } from "./ShopReducer";
 
+// mo quyen truy cap cho cac component con
 export function ShopProvider({ children }) {
   const [state, dispatch] = useReducer(shopReducer, initialState);
 
@@ -15,6 +16,7 @@ export function ShopProvider({ children }) {
     0,
   );
 
+  //cung cap du lieu cho cac component con
   return (
     <ShopContext.Provider
       value={{ ...state, dispatch, totalQuantity, totalPrice }}

@@ -4,7 +4,6 @@ import ProductItem from "./ProductItem";
 function ProductList() {
   const { products, keyword, category } = useShop();
 
-  // Phải thỏa CẢ HAI điều kiện: đúng tên VÀ đúng danh mục
   const filteredProducts = products.filter((product) => {
     const matchName = product.name
       .toLowerCase()
@@ -14,11 +13,7 @@ function ProductList() {
   });
 
   if (filteredProducts.length === 0) {
-    return (
-      <p className="text-center text-gray-500 py-12">
-        Không tìm thấy sản phẩm phù hợp.
-      </p>
-    );
+    return <p className="text-center text-gray-500 py-12"></p>;
   }
 
   return (
